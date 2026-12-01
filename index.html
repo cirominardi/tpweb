@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>"Casa tomada"</title>
+ 
+  <script type="module" src="https://unpkg.com/wired-elements/lib/wired-card.js?module"></script>
+  <script type="module" src="https://unpkg.com/wired-elements/lib/wired-link.js?module"></script>
+  <script type="module" src="https://unpkg.com/wired-elements/lib/wired-divider.js?module"></script>
+  <script type="module" src="https://unpkg.com/wired-elements/lib/wired-button.js?module"></script>
+
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+  <main class="contenedor-12">
+
+    <!-- Parte superior izquierda título centrado y cuadrado de imagen -->
+    <section class="col-8 columna-principal-arriba">
+      <wired-card elevation="2">
+        <div class="titulo-centro">
+          <h1>
+            <wired-link href="#inicio" elevation="0">Proyecto Cuento</wired-link>
+          </h1>
+        </div>
+      </wired-card>
+
+      <wired-card elevation="3">
+        <div class="caja-imagen-principal">
+          <img src="Img/portada.png" alt="Portada" class="img-relleno">
+        </div>
+      </wired-card>
+    </section>
+
+    <!-- Parte superior derecha integrantes al lado del título y cuadrado -->
+    <aside class="col-4">
+      <wired-card elevation="2">
+        <div class="bloque-integrantes">
+          <p class="titulo-integrantes"><strong>Integrantes</strong></p>
+          <ul class="lista-nombres">
+            <li>
+              <details class="ficha-integrante">
+                <summary>Chris</summary>
+                <div class="detalle-contenido">
+                  <div class="cuadro-foto-integrante">
+                    <img src="Img/chris.png" alt="Foto de Integrante 1" class="img-relleno">
+                  </div>
+                  <div>
+                    <h3>Chris Caro</h3>
+                    <h4>Legajo: 125543</h4>
+                  </div>
+                </div>
+              </details>
+            </li>
+            <li>
+              <details class="ficha-integrante">
+                <summary>Ciro</summary>
+                <div class="detalle-contenido">
+                  <div class="cuadro-foto-integrante cuadro-foto-integrante-2">
+                    <img src="Img/Ciro.png" alt="Foto de Integrante 2" class="img-relleno">
+                  </div>
+                  <div>
+                    <h3>Ciro Minardi</h3>
+                    <h4>Legajo: 119091/3</h4>
+                  </div>
+                </div>
+              </details>
+            </li>
+          </ul>
+        </div>
+      </wired-card>
+    </aside>
+
+    <!-- Texto explicativo debajo de la portada -->
+    <div class="col-12">
+      <h2>"Casa Tomada"</h2>
+      <p class="texto-general">
+        Nuestros juegos fueron hechos basados en un famoso cuento "Casa Tomada", del escritor Argentino Julio Cortázar. Publicado por primera vez en 1946, Casa Tomada narra la historia de dos hermanos, el narrador y su hermana Irene, quienes viven en una antigua casona solos. El narrador cuenta como la normalidad de sus vidas es interrumpida por varios sucesos que ocurren en las habitaciones y pasillos de dicha casona, hasta verse obligados a huir y abandonar su hogar. 
+        La idea detrás de esta elección de dicho cuento fue a través de una temática realizada en clase, en donde nos daban a elegir varios cuentos hechos por escritores Argentinos y, utilizando la historia como base, desarrollar una novela visual y juego. Esta pagina sirve para mostrar el como mi compañero, Chris Caro, y yo, Ciro Minardi, desarrollamos y publicamos nuestros juegos.
+      </p>
+    </div>
+
+    <!-- Divisor -->
+    <div class="col-12">
+      <wired-divider></wired-divider>
+    </div>
+
+    <!-- Dos tarjetitas -->
+    <section class="col-12 pila-tarjetas">
+      <wired-card elevation="2">
+        <div class="tarjeta-horizontal">
+          <div class="cuadro-foto-mini">
+            <img src="Img/aventura.png" alt="Aventura visual">
+          </div>
+          <div class="texto-tarjeta-mini">
+            <h4>Aventura visual</h4>
+            <p>Nuestro primer acercamiento al desarrollo de la novela visual empezó primero por planear el como se podría adaptar la historia en el formato elegido, buscando mantener los sucesos del libro original a la vez que nos preguntábamos como insertar nuevas ideas que mantuvieran el espíritu del cuento. Una vez terminada esta fase de planeación, el diagrama de flujo y que hubiéramos explayado el esqueleto de la historia, pasamos al entorno de Processing, en donde con ayuda de varios arreglos, condicionales y herramientas similares, creamos un sistema de elección de botones los cuales avanzaban con la narrativa. Implementamos también imágenes para ambientar cada parte del relato, junto con un sonido de fondo, para ambientar la novela visual y darle ese toque de incomodidad y terror.</p>
+            <div class="boton-tarjeta">
+              <wired-button
+                elevation="2"
+                data-sketch="pmiw-tpfinalpart1/tpfinalparte1/tpfinalparte1/index.html"
+                data-title="Novela visual - Casa Tomada"
+              >Novela visual</wired-button>
+            </div>
+          </div>
+        </div>
+      </wired-card>
+
+      <wired-divider></wired-divider>
+
+      <wired-card elevation="2">
+        <div class="tarjeta-horizontal">
+          <div class="cuadro-foto-mini">
+            <img src="Img/videojuego.png" alt="Videojuego">
+          </div>
+   <div class="texto-tarjeta-mini">
+            <h4>Videojuego "Encuentra La Anomalia"</h4>
+            <p>Una vez terminada "Casa Tomada: La Novela Visual", nos encontramos cara a cara con una nueva propuesta: En base a la historia del cuento, desarrollar un videojuego que tome ciertos elementos del mismo y que mantenga la misma estética que tenia la novela visual, es decir, mismo apartado artistico y visual pero con el agregado de nuevas formas de interactuar con el entorno y la posibilidad de ganar o perder. Con esto en mente, mi compañero y yo nos pusimos manos a la obra, buscando ofrecer algo que utilizara varios elementos de investigacion/exploracion por uno de los pasillos de la casona, inspirados por una parte del relato original. Tras algunas conversaciones, encontramos una idea que, a pesar de ser algo ambiciosa, podia funcionar; seria un juego en donde el protagonista debe analizar las habitaciones y buscar pistas para determinar si habia alguien o algo en la habitacion, de ahi se presentarian las opciones de como actuar. 
+            Con todo en mente, empezamos la ardua tarea de programar y crear dicho juego, implementando elementos del trabajo anterior como las imagenes/sonido e ambientacion, a la vez que metiamos nuevas cosas con las clases y objetos, por ejemplo, para un sistema de vidas, de interactuar con el entorno, de llamar al policia, etc. A pesar de que no llegamos a meter todos los elementos que imaginamos en un principio, el resultado final nos parece bastante bueno y entretenido.</p>
+            <div class="boton-tarjeta">
+              <button
+                type="button"
+                class="enlace-boton"
+                style="background: none; border: none; padding: 0; cursor: pointer;"
+                data-sketch="pmiw-tpfinalparte2/pmiw-tpfinalparte2/tpfinalparte2/index.html"
+                data-title='Videojuego "Encuentra La Anomalia"'
+              >
+                <wired-button elevation="2">Videojuego</wired-button>
+              </button>
+            </div>
+          </div>
+        </div>
+      </wired-card>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Tecnologias web · 2026</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/gh/entorno3/sketch-dialog@2.0.0/sketch-dialog.js"></script>
+</body>
+</html>
